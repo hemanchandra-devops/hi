@@ -20,8 +20,7 @@ Aspiring DevOps & Cloud Engineer | AWS | Kubernetes | Terraform | CI/CD | DevSec
 
 # 🚀 About Me
 
-I’m an entry-level DevOps enthusiast with strong hands-on project experience in cloud automation and container orchestration. I’ve built automated CI/CD workflows using Jenkins and GitHub Actions, provisioned AWS environments with Terraform, and deployed containerized applications on Amazon EKS. 
-I’m excited to bring my foundational skills in IaC, Kubernetes, and DevSecOps to a junior DevOps or Cloud Engineer role where I can grow and contribute to reliable cloud infrastructure.
+Aspiring DevOps Engineer with strong foundational knowledge and practical project experience in designing CI/CD pipelines, automating AWS infrastructure with Terraform, and deploying containerized applications on Kubernetes. Proficient in AWS, Jenkins, GitHub Actions, Docker, Kubernetes, Amazon EKS, Terraform, Ansible, monitoring, and DevSecOps practices.
 
 ### I specialize in
 
