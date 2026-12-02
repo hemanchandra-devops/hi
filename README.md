@@ -1,12 +1,8 @@
 <h1 align="center">Hi 👋, I'm  Heman Chandra Mamidala</h1>
 
 <h3 align="center">
-DevOps Engineer | AWS | Kubernetes | Terraform | GitOps | DevSecOps
+Aspiring DevOps & Cloud Engineer | AWS | Kubernetes | Terraform | CI/CD | DevSecOps
 </h3>
-
-<p align="center">
-Building scalable cloud infrastructure, automating software delivery, and implementing secure, production-ready DevOps platforms.
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/heman-chandra" target="_blank">
@@ -24,9 +20,8 @@ Building scalable cloud infrastructure, automating software delivery, and implem
 
 # 🚀 About Me
 
-I’m a DevOps Engineer with hands-on experience designing and implementing CI/CD pipelines, automating AWS infrastructure using Terraform, and deploying containerized applications on Kubernetes.
-
-My technical expertise includes AWS, Jenkins, GitHub Actions, Docker, Kubernetes, Amazon EKS, Terraform, Ansible, monitoring, and DevSecOps practices. I’m particularly interested in cloud infrastructure automation, CI/CD, Kubernetes, Infrastructure as Code, and building scalable and reliable cloud environments.
+I’m an entry-level DevOps enthusiast with strong hands-on project experience in cloud automation and container orchestration. I’ve built automated CI/CD workflows using Jenkins and GitHub Actions, provisioned AWS environments with Terraform, and deployed containerized applications on Amazon EKS. 
+I’m excited to bring my foundational skills in IaC, Kubernetes, and DevSecOps to a junior DevOps or Cloud Engineer role where I can grow and contribute to reliable cloud infrastructure.
 
 ### I specialize in
 
@@ -52,36 +47,28 @@ My technical expertise includes AWS, Jenkins, GitHub Actions, Docker, Kubernetes
 | **[ArgoCD](https://github.com/hemanchandra-devops/argocd)**                              | GitOps-based Kubernetes deployment using Argo CD                    | ArgoCD                    |
 | **[Roboshop Helm](https://github.com/hemanchandra-devops/helm-roboshop)**                              | Helm charts for Kubernetes application deployment                    | Helm • Kubernetes                    |
 | **[Kubernetes Ingress](https://github.com/hemanchandra-devops/k8-ingress)**                              | Configure and manage Kubernetes Ingress                     | Kubernetes                    |
-| **[Taints,Tolerations, Node & Pod Affinity](https://github.com/hemanchandra-devops/k8-selectors)**                              | Kubernetes YAML manifests demonstrating different pod scheduling techniques and placement strategies.                    |Kubernetes                    |
 | **[Kubernetes Roboshop Statefulset](https://github.com/hemanchandra-devops/k8-roboshop-databases)**                              | container deployment, networking, configuration, health monitoring, persistent storage, and automatic scaling.                    | Kubernetes                    |
 | **[Kubernetes Roboshop](https://github.com/hemanchandra-devops/k8-roboshop.git)**                              | Deployed the Roboshop microservice on Kubernetes using Deployment, ConfigMap, and Service                    | Kubernetes                    |
-| **[Kubernetes Practice](https://github.com/hemanchandra-devops/k8-resources)**                              | Kubernetes fundamentals                    | Kubernetes                    |
 | **[Docker Roboshop](https://github.com/hemanchandra-devops/roboshop-docker.git)**                              | A microservices-based e-commerce application containerized using Docker and Docker Compose                    | Docker                   |
-| **[Docker Practice](https://github.com/hemanchandra-devops/dockerfiles.git)**                              | Docker instructions                    | Docker                    |
 | **[Terraform Aws VPC Module](https://github.com/hemanchandra-devops/terraform-aws-vpc.git)**                              | IaC project to create and manage AWS Virtual Private Cloud (VPC), subnets, Internet Gateway, NAT Gateway, route tables                    | Terraform                    |
 | **[Terraform Aws SG Module](https://github.com/hemanchandra-devops/terraform-aws-sg.git)**                              | IaC project to create and manage AWS Security Groups using reusable Terraform configurations, variables, locals, and outputs                    | Terraform                    |
 | **[Terraform Aws Instance Module](https://github.com/hemanchandra-devops/terraform-aws-instance)**                              | IaC project to provision and manage AWS EC2 instances using reusable Terraform configuration, variables, and outputs                   | Terraform                    |
 | **[Terraform Multiple Env](https://github.com/hemanchandra-devops/terraform-multiple-env)**                              | Managing and provisioning multiple AWS environments using Terraform, environment-specific variables, workspaces                    | Terraform                    |
-| **[Terraform Practice](https://github.com/hemanchandra-devops/terraform-practice)**                              | variables, outputs, data sources, loops, conditions, and state management                    | Terraform                    |
 | **[Ansible Roboshop Roles](https://github.com/hemanchandra-devops/ansible-roboshop-roles.git)**                              | Deployment using reusable Ansible Roles                    | Ansible                    |
 | **[Ansible Roboshop](https://github.com/hemanchandra-devops/ansible-roboshop.git)**                              | Automated end-to-end RoboShop application deployment using Ansible                    | Ansible                    |
-| **[Ansible Practice](https://github.com/hemanchandra-devops/ansible-practice.git)**                              | Playbooks, multiple plays, variables, inventory management, conditional statements, loops, facts gathering, functions, and error handling                   |        Ansible             |
 | **[Shell Scripting Common Roboshop](https://github.com/hemanchandra-devops/shell-roboshop-common.git)**                              | Automating repetitive activities, reducing manual intervention, and improving operational efficiency                   | Shell Scripting                    |
 | **[Shell Scripting Roboshop](https://github.com/hemanchandra-devops/shell-roboshop.git)**                              |Bash scripts to automate the installation, configuration, and deployment of RoboShop                    | Shell Scripting                    |
-| **[Shell Scripting Practice](https://github.com/hemanchandra-devops/shell-practice.git)**                              | Shell Scripting examples                    |    Shell Scripting                |
 ---
 
-# 🏗️ Production Highlights
+# 🏗️ Highlights
 
 * ✅ Built reusable Terraform modules for AWS infrastructure
-* ✅ Provisioned and managed Amazon EKS clusters
 * ✅ Automated CI/CD pipelines using GitHub Actions and Jenkins
 * ✅ Implemented GitOps workflows using ArgoCD
 * ✅ Containerized microservices using Docker
 * ✅ Deployed applications using Helm charts
 * ✅ Integrated DevSecOps security scanning into CI/CD
 * ✅ Configured monitoring and alerting with Prometheus & Grafana
-* ✅ Centralized logging using ELK Stack
 * ✅ Automated infrastructure and configuration management
 
 ---
